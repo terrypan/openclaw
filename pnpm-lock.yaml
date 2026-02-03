@@ -485,6 +485,15 @@ importers:
         specifier: workspace:*
         version: link:../..
 
+  extensions/viber:
+    dependencies:
+      openclaw:
+        specifier: workspace:*
+        version: link:../..
+      undici:
+        specifier: 7.19.2
+        version: 7.19.2
+
   extensions/voice-call:
     dependencies:
       '@sinclair/typebox':

@@ -1,0 +1,36 @@
+{
+  "name": "@openclaw/viber",
+  "version": "2026.1.30",
+  "description": "OpenClaw Viber channel plugin",
+  "type": "module",
+  "dependencies": {
+    "openclaw": "workspace:*",
+    "undici": "7.19.2"
+  },
+  "devDependencies": {
+    "openclaw": "workspace:*"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "viber",
+      "label": "Viber",
+      "selectionLabel": "Viber (Bot API)",
+      "docsPath": "/channels/viber",
+      "docsLabel": "viber",
+      "blurb": "Global messaging platform with Bot API (webhook-only).",
+      "aliases": [
+        "vb"
+      ],
+      "order": 85,
+      "quickstartAllowFrom": true
+    },
+    "install": {
+      "npmSpec": "@openclaw/viber",
+      "localPath": "extensions/viber",
+      "defaultChoice": "npm"
+    }
+  }
+}
